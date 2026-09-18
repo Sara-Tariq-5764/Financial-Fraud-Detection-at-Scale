@@ -106,7 +106,7 @@ See [docs/DATA.md](docs/DATA.md) for schema and usage notes.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Financial-Fraud-Detection-at-Scale.git
+git clone https://github.com/Sara-Tariq-5764/Financial-Fraud-Detection-at-Scale.git
 cd Financial-Fraud-Detection-at-Scale
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
